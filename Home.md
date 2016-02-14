@@ -15,7 +15,7 @@ Los Doramas no son producidos exclusivamente en Japón, también hay surcoreanos
 tas
 <UL>
 <LI><a href="http://facebook " >Facebook</a>
-<LI><a href="http://google.com.org " >Google</a>
+<LI><a href="https://www.google.com.mx/" >Google</a>
 <Li><a href=" http://doramastv.com/" > Doramastv</a>
 </UL>
 
